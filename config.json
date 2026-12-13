@@ -1,0 +1,66 @@
+{
+    "field_names": [
+        "Timestamp",
+        "CPU_Usage_%",
+        "CPU_Temperature_C",
+        "CPU_Package_Power_W",
+        "RAM_Usage_%",
+        "Swap_Usage_%",
+        "GPU_Usage_%",
+        "GPU_Power_W",
+        "VRAM_Usage_%",
+        "HDD_Life_%",
+        "HDD_Composite_Temp_C",
+        "HDD_Usage_%",
+        "Battery_Degradation_%",
+        "Network_Upload_B/s",
+        "Network_Download_B/s",
+        "Network_Errors_In",
+        "Network_Errors_Out",
+        "Packets_Dropped_In",
+        "Packets_Dropped_Out"
+    ],
+    
+    "sensors_to_find": {
+        "CPU_Usage_%" : {
+            "Text" : "CPU Total",
+            "Type" : "Load"
+        },
+        "CPU_Temperature_C" : {
+            "Text" : "Core Max",
+            "Type" : "Temperature"
+        },
+        "CPU_Package_Power_W" : {
+            "Text" : "CPU Package",
+            "Type" : "Power"
+        },
+        "GPU_Usage_%" : {
+            "Text" : "D3D 3D",
+            "Type" : "Load"
+        },
+        "GPU_Power_W" : {
+            "Text" : "GPU Power",
+            "Type" : "Power"
+        },
+        "VRAM_Usage_%" : {
+            "Text" : "Memory",
+            "Type" : "Load"
+        },
+        "HDD_Life_%" : {
+            "Text" : "Life",
+            "Type" : "Level"
+        },
+        "HDD_Composite_Temp_C" : {
+            "Text" : "Composite Temperature",
+            "Type" : "Temperature"
+        },
+        "HDD_Usage_%" : {
+            "Text" : "Used Space",
+            "Type" : "Load"
+        },
+        "Battery_Degradation_%" : {
+            "Text" : "Degradation Level",
+            "Type" : "Level"
+        }
+    }
+}
