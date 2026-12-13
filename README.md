@@ -2,6 +2,7 @@
 A Windows-exclusive Python-based automated monitor for computer health metrics, writes data to a CSV with log file, each day is its own file and new data gets appended to the day's files.
 
 REQUIRES LIBREHARDWAREMONITOR FOR MOST METRICS, WILL STILL WORK WITHOUT IT BUT I WON'T RECOMMEND IT
+REQUIRES PSUTIL AND REQUESTS MODULES FROM PYTHON TO RUN
 
 Comes with config file to be kept in same folder as py, field_names controls what columns are included in the CSV, sensors_to_find controls what sensors are collected by the program from LHM based on the "Type" and "Text" of the desired hardware sensors. 
 
