@@ -7,24 +7,24 @@ Comes with config file to be kept in same folder as py, field_names controls wha
 
 In Windows Task Scheduler for setup:
 General:
-Name = <give a name>
+Name = give a name
 Security options = Run only when user is logged on
 Configure for = Windows 10
 
 Triggers:
 Press New
 Begin the task = At log on
-Specific User = <your user>
+Specific User = your user
 Delay task for = 1 minute
-Repeat task every = <your interval>
+Repeat task every = your interval
 For a duration of = Indefininitely
 
 Actions:
 Press New
 Action = Start a program
-Program/script = <your pythonw.exe file path>
-Add arguments = <ComputerDoomsdayClock.py file path>
-Start in = <file path of folder ComputerDoomsdayClock.py is in>
+Program/script = your pythonw.exe file path
+Add arguments = ComputerDoomsdayClock.py file path
+Start in = filepath of folder ComputerDoomsdayClock.py is in
 
 Conditions:
 "Start the task only if the computer is idle for" is unchecked
