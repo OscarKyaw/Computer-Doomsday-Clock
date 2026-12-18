@@ -62,5 +62,28 @@
             "Text" : "Degradation Level",
             "Type" : "Level"
         }
+    },
+
+    "thresholds": {
+        "CPU_Temperature_C" : {
+            "warning" : 80,
+            "critical" : 90
+        },
+        "CPU_Usage_%" : {
+            "warning" : 85,
+            "critical" : 95
+        },
+        "GPU_Usage_%" : {
+            "warning" : 85,
+            "critical" : 95
+        },
+        "RAM_Usage_%" : {
+            "warning" : 85,
+            "critical" : 95
+        },
+        "HDD_Composite_Temp_C" : {
+            "warning" : 69,
+            "critical" : 74
+        }
     }
 }
